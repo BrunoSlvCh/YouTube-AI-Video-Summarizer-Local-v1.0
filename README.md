@@ -39,8 +39,8 @@ ollama pull llama3
 
 Clone o repositório:
 
-git clone https://github.com/seu-usuario/seu-repositorio.git  
-cd seu-repositorio
+git clone https://github.com/BrunoSlvCh/YouTube-AI-Video-Summarizer-Local-v1.0
+cd YouTube-AI-Video-Summarizer-Local-v1.0
 
 Instale as dependências:
 
